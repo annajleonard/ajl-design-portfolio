@@ -361,8 +361,9 @@
     display: block;
     margin: 0 auto;
 }
+.banner ~ .mid_mid img,
 .img16rad img {
-    border-radius: 16px;
+    border-radius: 20px;
 }
 .vrad40 video {
     border-radius: 40px;
@@ -422,7 +423,7 @@ video {
     height: auto;
     object-fit: cover;
     display: block;
-    border-radius: 10px;
+    border-radius: 16px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .works_icon:hover {
