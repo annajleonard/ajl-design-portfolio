@@ -132,7 +132,7 @@ p.copyright {
   grid-column-start: 2;
   grid-column-end: 10;
   border-top: 1px solid #231f20;
-  padding: 30px 0px 90px 0px;
+  padding: 30px 0px 10px 0px;
 }
 .footer_right {
   grid-row-start: 5;
@@ -282,7 +282,7 @@ p.copyright {
       padding: 0px 15px 0px 15px;
   }
   .footer_mid {
-    padding: 30px 15px 90px 15px;
+    padding: 30px 15px 10px 15px;
   }
   .hdr_left, .hdr_right,
   .banner,

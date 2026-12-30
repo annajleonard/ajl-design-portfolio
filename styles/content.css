@@ -5,24 +5,30 @@
     width: 100%;
     max-width: 42rem;
 }
-.contact-form__button {
+.btn {
+    display: inline-flex;
     align-self: flex-start;
-    padding: 0.85rem 1.5rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0.6rem 1.5rem;
     border: none;
-    border-radius: 999px;
+    border-radius: 99px;
     background-color: #1f1f1f;
     color: #ffffff;
     font: inherit;
-    font-weight: 600;
+    font-family: itc-avant-garde-gothic-pro, Poppins, sans-serif;
+    font-weight: 400;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    text-decoration: none;
 }
-.contact-form__button:focus-visible {
+.btn:focus-visible {
     outline: 3px solid rgba(78, 78, 78, 0.18);
     outline-offset: 3px;
 }
-.contact-form__button:hover {
-    background-color: #363636;
+.btn:hover {
+    background-color: #db2a7f;
+    color: #ffffff;
     transform: translateY(-1px);
 }
 .contact-form__field {
@@ -55,8 +61,8 @@
     box-shadow: 0 0 0 3px rgba(78, 78, 78, 0.12);
 }
 .contact-form__label {
-    font-size: 1.25rem;
-    font-weight: 600;
+    font-size: 1rem;
+    font-weight: 400;
     color: #1f1f1f;
 }
 .contact-form__status {
@@ -182,6 +188,13 @@
     width: 100%;
     height: auto;
     object-fit: contain;
+}
+/* Match grid track proportions to the paired images' intrinsic aspect ratios. */
+.img_fill_width .image_section_container.equal-height-images--brand {
+    grid-template-columns: 0.856fr 0.839fr;
+}
+.img_fill_width .image_section_container.equal-height-images--menu {
+    grid-template-columns: 0.813fr 1.286fr;
 }
 .image_section_container_captions {
     display: flex;
@@ -338,6 +351,7 @@
     height: auto;
     max-height: 600px;
     object-fit: contain;
+    border-radius: 16px;
 }
 .project_right {
     grid-row-start: 2;
@@ -354,8 +368,9 @@
     display: block;
     margin: 0 auto;
 }
+.banner ~ .mid_mid img,
 .img16rad img {
-    border-radius: 16px;
+    border-radius: 20px;
 }
 .vrad40 video {
     border-radius: 40px;
@@ -415,7 +430,7 @@ video {
     height: auto;
     object-fit: cover;
     display: block;
-    border-radius: 10px;
+    border-radius: 16px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .works_icon:hover {
@@ -516,9 +531,11 @@ video {
     .contact-form {
         gap: 1.25rem;
     }
-    .contact-form__button {
+    .contact-form .btn {
         width: 100%;
-        justify-content: center;
+    }
+    .img_fill_width .image_section_container.equal-height-images {
+        grid-template-columns: 1fr;
     }
     .image_section_container_captions {
         flex-direction: column;

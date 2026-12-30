@@ -30,9 +30,11 @@ Static portfolio site for Anna Leonard, featuring UX/UI case studies and graphic
 
 - `designs/graphic/celestial.html`
 - `designs/graphic/cheesychums.html`
+- `designs/graphic/mejiro.html`
 - `designs/graphic/narnia.html`
 - `designs/graphic/new_student.html`
 - `designs/graphic/racoon.html`
+- `designs/graphic/sipstir_drink.html`
 
 ## Project Structure
 
